@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layihe3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    
+        <img src="bank.svg" alt="bank a" class="bank-logo">
+        
+        <ul class="menu">
+        <li>БАНК</li>
+        <li>БИЗНЕС</li>
+        <li>ИНВЕСТИЦИИ</li>
+        <li>СТРАХОВАНИЕ</li>
+        <li>МОБАЙЛ</li>
+        <li>ПУТЕШЕСТВИЯ</li>
+        <li>РАЗВЛЕЧЕНИЯ</li>
+        </ul>
+
+    <div class="login">
+        <p class="loginbtn">ВОЙТИ</p>
+    </div>
+</div>
+
+
+<h1 class="title">Конвертер валют онлайн</h1>
+
+
+<div class="converter">
+
+  
+    <div>
+        <p class="smalltitle">У меня есть</p>
+        <div class="currency-section left">
+            <button class="curritem curritem -active">RUB</button>
+            <button class="curritem" >USD</button>
+            <button class="curritem" >EUR</button>
+            <button class="curritem" >GBP</button>
+        </div>
+
+        <div class="input-section">
+            <input id="leftInput" type="text" value="5000">
+            <span class="rate">1 RUB = 0.0135 USD</span>
+        </div>
+    </div>
+
+
+    
+    <div>
+        <p class="smalltitle">Хочу приобрести</p>
+
+        <div class="currency-section right">
+            <button class="curritem" >RUB</button>
+            <button class="curritem active">USD</button>
+            <button class="curritem">EUR</button>
+            <button class="curritem">GBP</button>
+        </div> 
+
+        <div class="input-section">
+            <input id="rightInput" type="text" value="67.6685">
+            <span class="rate">1 USD = 73.8896 RUB</span>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
